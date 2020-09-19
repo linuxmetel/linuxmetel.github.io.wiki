@@ -1,1 +1,1 @@
-Welcome to the linuxmetel.github.io wiki!
+Linuxmetel Web on GitHub PagesのWikiです。
